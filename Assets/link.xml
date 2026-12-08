@@ -1,0 +1,16 @@
+<linker>
+  <!-- 防止 IL2CPP 托管代码剥离把只在预制体/资源里被引用的类型删掉，
+       否则运行时会报 "The referenced script on this Behaviour is missing"
+       以及 "scripted object has a different serialization layout" -->
+  <assembly fullname="Assembly-CSharp" preserve="all" />
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all" />
+  <assembly fullname="UnityEngine.UI" preserve="all" />
+  <assembly fullname="spine-unity" preserve="all" />
+
+  <!-- Addressables：不保留会报
+       MissingMethodException: Default constructor not found for type
+       UnityEngine.ResourceManagement.ResourceManager+CompletedOperation`1
+       这类泛型实例化是运行时隐式创建的，剥离后构造器就没了 -->
+  <assembly fullname="Unity.Addressables" preserve="all" />
+  <assembly fullname="Unity.ResourceManager" preserve="all" />
+</linker>

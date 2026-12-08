@@ -1,0 +1,952 @@
+{
+ "items": [
+  {
+   "term": "AchieveItem_txtBearEnemyType",
+   "text": "消灭 {[VALUE]} 只熊"
+  },
+  {
+   "term": "AchieveItem_txtChestType",
+   "text": "开启宝箱 {[VALUE]} 次"
+  },
+  {
+   "term": "AchieveItem_txtDemonEnemyType",
+   "text": "消灭 {[VALUE]} 个火之王"
+  },
+  {
+   "term": "AchieveItem_txtDragonEnemyType",
+   "text": "消灭 {[VALUE]} 条火龙"
+  },
+  {
+   "term": "AchieveItem_txtGhostEnemyType",
+   "text": "消灭 {[VALUE]} 只幽灵"
+  },
+  {
+   "term": "AchieveItem_txtNormalEnemyType",
+   "text": "消灭 {[VALUE]} 个普通敌人"
+  },
+  {
+   "term": "AchieveItem_txtPrincessType",
+   "text": "营救公主 {[VALUE]} 次"
+  },
+  {
+   "term": "AchieveItem_txtWolfEnemyType",
+   "text": "消灭 {[VALUE]} 只野狼"
+  },
+  {
+   "term": "AchieveItem_txtBuySkinType",
+   "text": "拥有{[VALUE]}新皮肤"
+  },
+  {
+   "term": "AchieveItem_txtClaimDailyRewardType",
+   "text": "领取每日奖励{[VALUE]}次数"
+  },
+  {
+   "term": "AchieveItem_txtCompleteDesertType",
+   "text": "建立所有沙漠地图"
+  },
+  {
+   "term": "AchieveItem_txtCompleteEarthType",
+   "text": "建立全地球地图"
+  },
+  {
+   "term": "AchieveItem_txtCompleteIcelandType",
+   "text": "建立所有冰岛地图"
+  },
+  {
+   "term": "AchieveItem_txtCompleteInfernoType",
+   "text": "构建所有地狱地图"
+  },
+  {
+   "term": "AchieveItem_txtCompleteJadeType",
+   "text": "打造全玉地图"
+  },
+  {
+   "term": "AchieveItem_txtCompleteOlympusType",
+   "text": "构建所有奥林巴斯地图"
+  },
+  {
+   "term": "AchieveItem_txtOpenSidebarType",
+   "text": "打开侧边栏"
+  },
+  {
+   "term": "AchieveItem_txtPlayToLevelType",
+   "text": "玩到级别 {[VALUE]}"
+  },
+  {
+   "term": "AchievePopup_txtCompleted",
+   "text": "完成 {[VALUE]}"
+  },
+  {
+   "term": "AchievePopup_txttitle",
+   "text": "成就"
+  },
+  {
+   "term": "App_Name",
+   "text": "英雄塔战争"
+  },
+  {
+   "term": "BoldenVanBold",
+   "text": "BoldenVanBoldBrown"
+  },
+  {
+   "term": "Castle_txtBuild",
+   "text": "建造"
+  },
+  {
+   "term": "Castle_txtTitle",
+   "text": "城堡"
+  },
+  {
+   "term": "Castle_txtUpgrade",
+   "text": "升级"
+  },
+  {
+   "term": "Claim",
+   "text": "领取"
+  },
+  {
+   "term": "Congrats",
+   "text": "恭喜"
+  },
+  {
+   "term": "CoomingSoon_txt",
+   "text": "马上就来"
+  },
+  {
+   "term": "DailyItem_txtDay",
+   "text": "日 {[VALUE]}"
+  },
+  {
+   "term": "DailyQuestItem_txtBearEnemyType",
+   "text": "杀{[VALUE]}熊"
+  },
+  {
+   "term": "DailyQuestItem_txtBuySkinType",
+   "text": "购买{[VALUE]}英雄皮肤"
+  },
+  {
+   "term": "DailyQuestItem_txtChestType",
+   "text": "开宝{[VALUE]}次数"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteDesertType",
+   "text": "完整的沙漠地图"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteEarthType",
+   "text": "完整的地球地图"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteIcelandType",
+   "text": "完整的冰岛地图"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteInfernoType",
+   "text": "完整的地狱地图"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteJadeType",
+   "text": "完整的玉图"
+  },
+  {
+   "term": "DailyQuestItem_txtCompleteOlympusType",
+   "text": "完整的奥林巴斯地图"
+  },
+  {
+   "term": "DailyQuestItem_txtDemonEnemyType",
+   "text": "杀{[VALUE]}火之王"
+  },
+  {
+   "term": "DailyQuestItem_txtDragonEnemyType",
+   "text": "杀{[VALUE]}火龙"
+  },
+  {
+   "term": "DailyQuestItem_txtDragonGoldType",
+   "text": "杀{[VALUE]}金龙"
+  },
+  {
+   "term": "DailyQuestItem_txtFireType",
+   "text": "杀戮{[VALUE]}恶魔"
+  },
+  {
+   "term": "DailyQuestItem_txtGetFoodType",
+   "text": "获取食物 {[VALUE]} 次"
+  },
+  {
+   "term": "DailyQuestItem_txtGetGlovesType",
+   "text": "获得手套 {[VALUE]} 次"
+  },
+  {
+   "term": "DailyQuestItem_txtGetHolyWaterType",
+   "text": "获得圣水 {[VALUE]} 次"
+  },
+  {
+   "term": "DailyQuestItem_txtGetShieldType",
+   "text": "获得盾牌{[VALUE]}次"
+  },
+  {
+   "term": "DailyQuestItem_txtGetSwordType",
+   "text": "获得剑{[VALUE]}次"
+  },
+  {
+   "term": "DailyQuestItem_txtGhostEnemyType",
+   "text": "杀{[VALUE]}鬼"
+  },
+  {
+   "term": "DailyQuestItem_txtLevelPassedType",
+   "text": "胜利 {[VALUE]} 等级"
+  },
+  {
+   "term": "DailyQuestItem_txtLogIntoTheGameType",
+   "text": "登录游戏"
+  },
+  {
+   "term": "DailyQuestItem_txtOpenSidebarType",
+   "text": "打开侧边栏"
+  },
+  {
+   "term": "DailyQuestItem_txtNormalEnemyType",
+   "text": "杀{[VALUE]}哥布林"
+  },
+  {
+   "term": "DailyQuestItem_txtPoliceStickType",
+   "text": "杀戮{[VALUE]}僵尸"
+  },
+  {
+   "term": "DailyQuestItem_txtPrincessType",
+   "text": "拯救公主 {[VALUE]} 次"
+  },
+  {
+   "term": "DailyQuestItem_txtPushWallType",
+   "text": "推墙块 {[VALUE]} 次"
+  },
+  {
+   "term": "DailyQuestItem_txtSpiderType",
+   "text": "杀{[VALUE]}蜘蛛"
+  },
+  {
+   "term": "DailyQuestItem_txtWatchVideoRewardType",
+   "text": "观看视频奖励{[VALUE]}时间"
+  },
+  {
+   "term": "DailyQuestItem_txtWolfEnemyType",
+   "text": "杀{[VALUE]}狼"
+  },
+  {
+   "term": "DailyQuestItem_txtYetiType",
+   "text": "杀死{[VALUE]}冰熊"
+  },
+  {
+   "term": "DailyQuest_txtCountDown",
+   "text": "每日任务将重新加载：{[VALUE]}"
+  },
+  {
+   "term": "DailyQuest_txtTitle",
+   "text": "每日任务"
+  },
+  {
+   "term": "DailyReward_txtTitle",
+   "text": "每日奖励"
+  },
+  {
+   "term": "FaceBookConnect_txtTitle",
+   "text": "Facebook 连接"
+  },
+  {
+   "term": "FacebookConnect_txtGet500Coins",
+   "text": "获得500金币"
+  },
+  {
+   "term": "FacebookConnect_txtWarning",
+   "text": "我们不会向您的墙发送垃圾邮件"
+  },
+  {
+   "term": "GiftCode_txtDescription",
+   "text": "加入我们的小组\n将来收到礼物代码"
+  },
+  {
+   "term": "GiftCode_txtTitle",
+   "text": "输入您的礼品代码"
+  },
+  {
+   "term": "GiftCode_txtWarring",
+   "text": "代码不正确"
+  },
+  {
+   "term": "GiftPopup_txtNoti",
+   "text": "你有一个新项目"
+  },
+  {
+   "term": "'Golden medal total:'",
+   "text": "糖果总数："
+  },
+  {
+   "term": "Home_txtCastle",
+   "text": "城堡"
+  },
+  {
+   "term": "Home_txtLevel",
+   "text": "等级 {[VALUE]}"
+  },
+  {
+   "term": "Home_txtLibrary",
+   "text": "图书馆"
+  },
+  {
+   "term": "Home_txtQuest",
+   "text": "任务"
+  },
+  {
+   "term": "Home_txtSkin",
+   "text": "皮肤"
+  },
+  {
+   "term": "InGame_Level11_txtTutorial",
+   "text": "拿到钥匙打开宝藏"
+  },
+  {
+   "term": "InGame_Level1_txtProcess",
+   "text": "英雄>敌人->杀死敌人"
+  },
+  {
+   "term": "InGame_Level1_txtTutorial",
+   "text": "按住并拖动"
+  },
+  {
+   "term": "InGame_Level2_txtTutorial",
+   "text": "杀死所有敌人"
+  },
+  {
+   "term": "InGame_Level3_txtTutorial",
+   "text": "你可以点击塔"
+  },
+  {
+   "term": "InGame_Level7_txtTutorial",
+   "text": "拯救公主"
+  },
+  {
+   "term": "LeaderBoard_txtCountry",
+   "text": "国家"
+  },
+  {
+   "term": "LeaderBoard_txtNoti",
+   "text": "再次检查您的网络连接！"
+  },
+  {
+   "term": "LeaderBoard_txtTitle",
+   "text": "排行榜"
+  },
+  {
+   "term": "LeaderBoard_txtWord",
+   "text": "世界"
+  },
+  {
+   "term": "LibraryItem_txtComingsoon",
+   "text": "即将到来"
+  },
+  {
+   "term": "LibraryPopup_txtBazen HeroDescription",
+   "text": "英雄来自德玛西亚王国。德玛西亚的公主被怪物绑架了。他正在拯救公主并在其他帝国寻找宝藏的路上。"
+  },
+  {
+   "term": "LibraryPopup_txtBearDescription",
+   "text": "熊被归类为类似狗的食肉动物。它们通常在白天进食，嗅觉灵敏，造成巨大伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtBlood SwordDescription",
+   "text": "血剑是用恶魔之血锻造而成的剑。它拥有超乎人类想像的力量"
+  },
+  {
+   "term": "LibraryPopup_txtBomb GoblinDescription",
+   "text": "炸弹哥布林是一种身上总是携带炸弹的哥布林，强悍无情到死都报复敌人的地步"
+  },
+  {
+   "term": "LibraryPopup_txtBowDescription",
+   "text": "弓箭是伊巴夏王国的古老宝藏，有着可怕的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtBunyipDescription",
+   "text": "本耶普是澳大利亚原住民神话中的一种生物，据说潜伏在沼泽、死水潭、小溪、河床和水坑中。"
+  },
+  {
+   "term": "LibraryPopup_txtDemonDescription",
+   "text": "恶魔是一种超自然的存在，以残忍和残忍着称，经常出现在神话中。它们造成了相当大的损害。"
+  },
+  {
+   "term": "LibraryPopup_txtEvil TreantDescription",
+   "text": "邪恶树人是怪物之王，目标是报复那些砍伐树木的人，健康和力量很高，可以在几个音符中看到敌人"
+  },
+  {
+   "term": "LibraryPopup_txtFire DragonDescription",
+   "text": "火龙以其致命的火力和飞行能力而闻名。他们变得更大，更强壮，而且变得更加可怕。"
+  },
+  {
+   "term": "LibraryPopup_txtFire StaffDescription",
+   "text": "火法杖是远古法师的宝物，用来增加超大威力"
+  },
+  {
+   "term": "LibraryPopup_txtFirelordDescription",
+   "text": "火焰领主挥舞着一根燃烧的法杖，能够通过眼睛和法杖投射能量，能造成相当大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtGhostDescription",
+   "text": "鬼魂是可以出现在生者面前的灵魂或死者或动物的灵魂。他们像恶魔一样无情，会造成巨大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtGoblinDescription",
+   "text": "它们个子小、淘气、贪婪，尤其是对黄金和珠宝。他们造成的伤害很小。"
+  },
+  {
+   "term": "LibraryPopup_txtGolden DragonDescription",
+   "text": "金龙是所有金属龙中最强壮、最威严的，被认为是龙族的顶点，能造成巨大伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtHoly WaterDescription",
+   "text": "圣水是来自莉拉莉的魔法水，是从佐恩女巫种植的玫瑰植物精华中提取的。"
+  },
+  {
+   "term": "LibraryPopup_txtHydraDescription",
+   "text": "九头蛇是多头龙，有再生能力，铠甲极其恐怖"
+  },
+  {
+   "term": "LibraryPopup_txtIce BearDescription",
+   "text": "冰熊是一只聪明强壮的雪熊。他们喜欢吃鱼和小动物。然而，他们不喜欢人类。他们会造成很大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtIce DragonDescription",
+   "text": "像火龙一样，冰龙是四足爬行动物，拥有巨大的翅膀和超强的伤害"
+  },
+  {
+   "term": "LibraryPopup_txtIce StaffDescription",
+   "text": "冰法杖是远古法师的宝物，用来增加超大威力"
+  },
+  {
+   "term": "LibraryPopup_txtInfinity GauntletDescription",
+   "text": "无限手套是一种起源于马萨宇宙的手套，蕴含着可以从太空召唤生物的巨大力量。"
+  },
+  {
+   "term": "LibraryPopup_txtIron KnifeDescription",
+   "text": "铁刀是在斯瓦尔火山中锻造的特殊刀，它使敌人不断受伤流血，无法挽回。"
+  },
+  {
+   "term": "LibraryPopup_txtJade SwordDescription",
+   "text": "玉剑是由玉中最好的工匠锻造的剑。它会造成巨大的伤害"
+  },
+  {
+   "term": "LibraryPopup_txtKappaDescription",
+   "text": "河童是拟人化的爬行动物，生活在河流和溪流中。他们可以吐出减少能量的强大毒药"
+  },
+  {
+   "term": "LibraryPopup_txtKatana SwordDescription",
+   "text": "武士刀是日本武士历史上使用的钢剑。"
+  },
+  {
+   "term": "LibraryPopup_txtKrakenDescription",
+   "text": "克拉肯是传说中的巨大海怪，庞大的体型和可怕的力量让敌人胆寒。"
+  },
+  {
+   "term": "LibraryPopup_txtLightning StaffDescription",
+   "text": "闪电法杖是古代法师的宝物，用来增加超大威力"
+  },
+  {
+   "term": "LibraryPopup_txtLuccy PrincessDescription",
+   "text": "这是德玛西亚王国的公主，被绑或锁在铁笼子里<br>通过击败敌人来拯救公主。"
+  },
+  {
+   "term": "LibraryPopup_txtMaceDescription",
+   "text": "狼牙棒是只有超强战士才能使用的特殊武器。即使它有点慢，它也能击晕和杀死敌人"
+  },
+  {
+   "term": "LibraryPopup_txtPoison PythonDescription",
+   "text": "毒蟒是一种成年巨蟒，它的毒液具有巨大的破坏力。"
+  },
+  {
+   "term": "LibraryPopup_txtPoison SpiderDescription",
+   "text": "蜘蛛是有 8 条腿的节肢动物，可以喷洒毒液。他们会造成很大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtPoison StaffDescription",
+   "text": "毒杖是上古法师的宝物，用来增加超大威力"
+  },
+  {
+   "term": "LibraryPopup_txtPollaxeDescription",
+   "text": "波拉克斯是一种欧洲长柄武器，被中世纪的步兵广泛使用。"
+  },
+  {
+   "term": "LibraryPopup_txtPower BreadDescription",
+   "text": "德玛西亚名厨罗宾兹为庆祝露西公主 20 岁生日而制作的超能力面包"
+  },
+  {
+   "term": "LibraryPopup_txtRed SpiderDescription",
+   "text": "蜘蛛是有 8 条腿的节肢动物，可以用丝绸击落敌人。他们会造成很大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtShurikenDescription",
+   "text": "手里剑是消耗性的投掷武器，可以刺穿多个敌人。在我们之后，它们有 50% 的机会再次被回收"
+  },
+  {
+   "term": "LibraryPopup_txtTher AxeDescription",
+   "text": "雷神战斧是一把威力强大的斧锤，能产生强烈的破坏性电脉冲。"
+  },
+  {
+   "term": "LibraryPopup_txtUmibozuDescription",
+   "text": "海坊主经常在夜间出没于海面，体型巨大，能造成很大的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtUnbeaten ShieldDescription",
+   "text": "盾牌是德玛西亚绝对牢不可破的防御武器——拥有它的人立于不败之地，只有英雄才有资格使用它。"
+  },
+  {
+   "term": "LibraryPopup_txtUndeathDescription",
+   "text": "亡灵是神话、传说或小说中的生物，它们已经死了，但表现得好像他们还活着。他们造成了如此多的伤害。"
+  },
+  {
+   "term": "LibraryPopup_txtWendigoDescription",
+   "text": "温迪戈是一种恶灵、贪婪、永不满足的饥饿、渴望吃弱者肉的生物。"
+  },
+  {
+   "term": "LibraryPopup_txtWerewolfDescription",
+   "text": "狼人是被诅咒的狼。他们在月夜捕猎猎物并诅咒任何看到"
+  },
+  {
+   "term": "LibraryPopup_txtWolfDescription",
+   "text": "狼是长着浓密尾巴的犬科动物。如果他们很危险，他们可以咬死一个人。"
+  },
+  {
+   "term": "LibraryPopup_txtZombieDescription",
+   "text": "僵尸是神话中的不死生物，通过尸体复活而产生。他们造成如此大的伤害并吃掉大脑。"
+  },
+  {
+   "term": "Library_txtTitle",
+   "text": "图书馆"
+  },
+  {
+   "term": "Loading_txtLoading",
+   "text": "加载"
+  },
+  {
+   "term": "Login_txtEnterText",
+   "text": "输入文字"
+  },
+  {
+   "term": "Login_txtSelectCountry",
+   "text": "选择国家"
+  },
+  {
+   "term": "Login_txtTitle",
+   "text": "玩家资料"
+  },
+  {
+   "term": "LosePopup_txtTapToReplay",
+   "text": "点击再来一局"
+  },
+  {
+   "term": "LosePopup_txtTitle",
+   "text": "你输了！"
+  },
+  {
+   "term": "NewUpdate_txtDontShowAgain",
+   "text": "不再显示此内容"
+  },
+  {
+   "term": "NewUpdate_txtTitle",
+   "text": "新更新"
+  },
+  {
+   "term": "QuestInGame_txtCollectChestType",
+   "text": "等级 {[VALUE]} : 打开宝箱"
+  },
+  {
+   "term": "QuestInGame_txtCollectGoldType",
+   "text": "等级 {[VALUE]} : 收集金币"
+  },
+  {
+   "term": "QuestInGame_txtKillAllType",
+   "text": "等级 {[VALUE]} : 杀死所有敌人"
+  },
+  {
+   "term": "QuestInGame_txtKillBearType",
+   "text": "等级 {[VALUE]} : 杀死熊"
+  },
+  {
+   "term": "QuestInGame_txtKillBoneType",
+   "text": "等级 {[VALUE]} : 杀骨"
+  },
+  {
+   "term": "QuestInGame_txtKillDemonType",
+   "text": "等级 {[VALUE]} : 杀死恶魔"
+  },
+  {
+   "term": "QuestInGame_txtKillDragonGoldType",
+   "text": "等级 {[VALUE]} : 杀金龙"
+  },
+  {
+   "term": "QuestInGame_txtKillDragonType",
+   "text": "等级 {[VALUE]} : 杀龙"
+  },
+  {
+   "term": "QuestInGame_txtKillFireType",
+   "text": "等级 {[VALUE]} : 杀火"
+  },
+  {
+   "term": "QuestInGame_txtKillGhostType",
+   "text": "等级 {[VALUE]} : 杀鬼"
+  },
+  {
+   "term": "QuestInGame_txtKillPoliceStickType",
+   "text": "等级 {[VALUE]} : 杀死僵尸"
+  },
+  {
+   "term": "QuestInGame_txtKillSpiderType",
+   "text": "等级 {[VALUE]} : 杀死蜘蛛"
+  },
+  {
+   "term": "QuestInGame_txtKillWolfType",
+   "text": "等级 {[VALUE]} : 杀狼"
+  },
+  {
+   "term": "QuestInGame_txtKillYetiType",
+   "text": "等级 {[VALUE]} : 杀死雪人"
+  },
+  {
+   "term": "QuestInGame_txtSavePrincessType",
+   "text": "等级 {[VALUE]} : 拯救公主"
+  },
+  {
+   "term": "Quest_Achieve",
+   "text": "成就"
+  },
+  {
+   "term": "Quest_DailyQuest",
+   "text": "每日任务"
+  },
+  {
+   "term": "Quest_SpecialGift",
+   "text": "特别的礼物"
+  },
+  {
+   "term": "Quest_txtTitle",
+   "text": "任务"
+  },
+  {
+   "term": "Rating_txtDescription",
+   "text": "请评价 5 星\n谢谢你，爱你！"
+  },
+  {
+   "term": "Rating_txtTitle",
+   "text": "评分"
+  },
+  {
+   "term": "RescueParty_txtTitle",
+   "text": "玩游戏，从公主那里获得糖果"
+  },
+  {
+   "term": "RescueParty_txtTitleBottom",
+   "text": "金牌总数："
+  },
+  {
+   "term": "RescueParty_txtTitleCongrate",
+   "text": "你在前 100 名\n这是你的奖励："
+  },
+  {
+   "term": "'Season ends in:'",
+   "text": "赛季结束于："
+  },
+  {
+   "term": "SelectLanguage_txtDescripttion",
+   "text": "选择语言"
+  },
+  {
+   "term": "SelectLanguage_txtTitle",
+   "text": "语言"
+  },
+  {
+   "term": "Setting_txtLanguage",
+   "text": "语言"
+  },
+  {
+   "term": "Setting_txtRateUs",
+   "text": "评价我们"
+  },
+  {
+   "term": "Setting_txtRestore",
+   "text": "恢复购买"
+  },
+  {
+   "term": "Setting_txtTitle",
+   "text": "设置"
+  },
+  {
+   "term": "Setting_txtVersion",
+   "text": "版本 {[VALUE]}"
+  },
+  {
+   "term": "Shop_txtMoreCoins",
+   "text": "更多硬币？"
+  },
+  {
+   "term": "Shop_txtTitle",
+   "text": "店铺"
+  },
+  {
+   "term": "SkinItem_txtAchieve",
+   "text": "成就"
+  },
+  {
+   "term": "SkinItem_txtDailyReward",
+   "text": "每日奖励"
+  },
+  {
+   "term": "SkinItem_txtGiftCode",
+   "text": "礼品码"
+  },
+  {
+   "term": "SkinItem_txtRescueParty",
+   "text": "万圣节"
+  },
+  {
+   "term": "SkinItem_txtWathAds",
+   "text": "看广告"
+  },
+  {
+   "term": "WinPopup_TapToContinue",
+   "text": "点按以继续"
+  },
+  {
+   "term": "WinPopup_txtTitle",
+   "text": "你赢了！"
+  },
+  {
+   "term": "WorldCollect_txtVisit",
+   "text": "访问"
+  },
+  {
+   "term": "World_txtTitle",
+   "text": "世界"
+  },
+  {
+   "term": "libraryItem_txtUnlock",
+   "text": "解锁等级 {[VALUE]}"
+  },
+  {
+   "term": "txtClaim",
+   "text": "领取"
+  },
+  {
+   "term": "txtCongrats!",
+   "text": "恭喜！"
+  },
+  {
+   "term": "txtLevel",
+   "text": "等级"
+  },
+  {
+   "term": "txtName",
+   "text": "姓名"
+  },
+  {
+   "term": "txtNoThanks",
+   "text": "不，谢谢！"
+  },
+  {
+   "term": "txtSkip",
+   "text": "跳过"
+  },
+  {
+   "term": "txtUpdate",
+   "text": "更新"
+  },
+  {
+   "term": "txtUse",
+   "text": "用"
+  },
+  {
+   "term": "Thanksgiving_txtTitle",
+   "text": "战胜敌人，收集火鸡"
+  },
+  {
+   "term": "TGLuckySpin_txtTitle",
+   "text": "你收到了新皮肤！"
+  },
+  {
+   "term": "LibraryPopup_txtBazen HeroName",
+   "text": "巴赞勇士"
+  },
+  {
+   "term": "LibraryPopup_txtBearName",
+   "text": "熊"
+  },
+  {
+   "term": "LibraryPopup_txtBomb GoblinName",
+   "text": "炸弹哥布林"
+  },
+  {
+   "term": "LibraryPopup_txtGoblinName",
+   "text": "哥布林"
+  },
+  {
+   "term": "LibraryPopup_txtBunyipName",
+   "text": "本耶普"
+  },
+  {
+   "term": "LibraryPopup_txtFirelordName",
+   "text": "火焰领主"
+  },
+  {
+   "term": "LibraryPopup_txtFire DragonName",
+   "text": "火龙"
+  },
+  {
+   "term": "LibraryPopup_txtGolden DragonName",
+   "text": "金龙"
+  },
+  {
+   "term": "LibraryPopup_txtEvil TreantName",
+   "text": "邪恶树人"
+  },
+  {
+   "term": "LibraryPopup_txtDemonName",
+   "text": "恶魔"
+  },
+  {
+   "term": "LibraryPopup_txtGhostName",
+   "text": "鬼魂"
+  },
+  {
+   "term": "LibraryPopup_txtUndeathName",
+   "text": "亡灵"
+  },
+  {
+   "term": "LibraryPopup_txtHydraName",
+   "text": "九头蛇"
+  },
+  {
+   "term": "LibraryPopup_txtIce BearName",
+   "text": "冰熊"
+  },
+  {
+   "term": "LibraryPopup_txtIce DragonName",
+   "text": "冰龙"
+  },
+  {
+   "term": "LibraryPopup_txtKappaName",
+   "text": "河童"
+  },
+  {
+   "term": "LibraryPopup_txtKrakenName",
+   "text": "克拉肯"
+  },
+  {
+   "term": "LibraryPopup_txtPoison PythonName",
+   "text": "毒蟒"
+  },
+  {
+   "term": "LibraryPopup_txtZombieName",
+   "text": "僵尸"
+  },
+  {
+   "term": "LibraryPopup_txtLuccy PrincessName",
+   "text": "露西公主"
+  },
+  {
+   "term": "LibraryPopup_txtPoison SpiderName",
+   "text": "毒蜘蛛"
+  },
+  {
+   "term": "LibraryPopup_txtRed SpiderName",
+   "text": "红蜘蛛"
+  },
+  {
+   "term": "LibraryPopup_txtUmibozuName",
+   "text": "海坊主"
+  },
+  {
+   "term": "LibraryPopup_txtWendigoName",
+   "text": "温迪戈"
+  },
+  {
+   "term": "LibraryPopup_txtWolfName",
+   "text": "狼"
+  },
+  {
+   "term": "LibraryPopup_txtWerewolfName",
+   "text": "狼人"
+  },
+  {
+   "term": "LibraryPopup_txtTher AxeName",
+   "text": "雷神战斧"
+  },
+  {
+   "term": "LibraryPopup_txtBowName",
+   "text": "弓"
+  },
+  {
+   "term": "LibraryPopup_txtLightning StaffName",
+   "text": "闪电法杖"
+  },
+  {
+   "term": "LibraryPopup_txtFire StaffName",
+   "text": "火法杖"
+  },
+  {
+   "term": "LibraryPopup_txtPower BreadName",
+   "text": "能量面包"
+  },
+  {
+   "term": "LibraryPopup_txtInfinity GauntletName",
+   "text": "无限手套"
+  },
+  {
+   "term": "LibraryPopup_txtHoly WaterName",
+   "text": "圣水"
+  },
+  {
+   "term": "LibraryPopup_txtIce StaffName",
+   "text": "冰法杖"
+  },
+  {
+   "term": "LibraryPopup_txtIron KnifeName",
+   "text": "铁刀"
+  },
+  {
+   "term": "LibraryPopup_txtMaceName",
+   "text": "狼牙棒"
+  },
+  {
+   "term": "LibraryPopup_txtPoison StaffName",
+   "text": "毒法杖"
+  },
+  {
+   "term": "LibraryPopup_txtPollaxeName",
+   "text": "长柄战斧"
+  },
+  {
+   "term": "LibraryPopup_txtUnbeaten ShieldName",
+   "text": "不败之盾"
+  },
+  {
+   "term": "LibraryPopup_txtShurikenName",
+   "text": "手里剑"
+  },
+  {
+   "term": "LibraryPopup_txtJade SwordName",
+   "text": "玉剑"
+  },
+  {
+   "term": "LibraryPopup_txtBlood SwordName",
+   "text": "血剑"
+  },
+  {
+   "term": "LibraryPopup_txtKatana SwordName",
+   "text": "武士刀"
+  },
+  {
+   "term": "LeaderBoard_txtWorldRank",
+   "text": "世界排名"
+  },
+  {
+   "term": "Login_txtConnecting",
+   "text": "连接中..."
+  }
+ ]
+}

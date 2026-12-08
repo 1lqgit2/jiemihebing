@@ -1,0 +1,3622 @@
+fileFormatVersion: 2
+guid: 9b0c279620d7e924f838a5e9f9e23af5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6545726672087434811
+    second: gameplay_item_gold_1
+  - first:
+      213: 7822297051435536566
+    second: gameplay_item_gold_2
+  - first:
+      213: 2517176644388971322
+    second: gameplay_item_gold_3
+  - first:
+      213: 145774080976471716
+    second: gameplay_item_gold_4
+  - first:
+      213: -5414581780764733451
+    second: gameplay_item_gold_5
+  - first:
+      213: 8250025231661251233
+    second: gameplay_item_sword
+  - first:
+      213: 8887361395205676501
+    second: gameplay_quest_bar
+  - first:
+      213: 5976396122727700101
+    second: gameplay_btn_detail_x5
+  - first:
+      213: 5533295349722580473
+    second: gameplay_btn_home
+  - first:
+      213: 4668188373446911736
+    second: gameplay_btn_replay
+  - first:
+      213: 1895526956935216804
+    second: gameplay_skin_complete
+  - first:
+      213: 847475022540439027
+    second: gameplay_skin_shadow
+  - first:
+      213: 673206188246838489
+    second: gameplay_tittle_level
+  - first:
+      213: 7015473772080652650
+    second: gameplay_tower_between
+  - first:
+      213: -7240464063271823123
+    second: gameplay_tower_bottom
+  - first:
+      213: -1585498978925113915
+    second: gameplay_tower_enemy_between
+  - first:
+      213: 4699660772906331629
+    second: gameplay_tower_enemy_bottom
+  - first:
+      213: 6099671422235852892
+    second: gameplay_tower_enemy_inside
+  - first:
+      213: -8228974141952149824
+    second: gameplay_tower_enemy_top
+  - first:
+      213: 2237451748359136264
+    second: gameplay_tower_inside
+  - first:
+      213: 1158205708604212849
+    second: gameplay_tower_top
+  - first:
+      213: -4877197636819253597
+    second: gameplay_tower
+  - first:
+      213: 4751602374758848665
+    second: gameplay_tower_enemy
+  - first:
+      213: -8279904542239453188
+    second: gameplay_tower_inside_2
+  - first:
+      213: 369607091696832381
+    second: gameplay_tower_inside_3
+  - first:
+      213: 3934250709272489418
+    second: gameplay_btn_skip
+  - first:
+      213: 4075753181452338098
+    second: gameplay_win_element_flag
+  - first:
+      213: -3477597319217222227
+    second: gameplay_win_lose_popup
+  - first:
+      213: 1109311379387859438
+    second: gameplay_gift_progeress_foreground
+  - first:
+      213: 5909760791992350951
+    second: gameplay_gift_progressbar
+  - first:
+      213: -7289435275226691232
+    second: gameplay_element_wall
+  - first:
+      213: 2274444999300074175
+    second: gameplay_tower_flag_enemy
+  - first:
+      213: -2296925493435101212
+    second: gameplay_btn_castle
+  - first:
+      213: -5068940687272870898
+    second: noti
+  - first:
+      213: -3971145852178374801
+    second: gameplay_element_gloves
+  - first:
+      213: 6855526191491252240
+    second: gameplay_element_food
+  - first:
+      213: 7770131990814956827
+    second: gameplay_element_shield
+  - first:
+      213: -1676002762206822112
+    second: gameplay_element_key
+  - first:
+      213: 7108452080682524081
+    second: gameplay_element_cage
+  - first:
+      213: 3632344012840221444
+    second: gameplay_quest_chest
+  - first:
+      213: -7650986580590312412
+    second: gameplay_quest_demon
+  - first:
+      213: 103314631041108198
+    second: gameplay_quest_dragon
+  - first:
+      213: 9014220908475875894
+    second: gameplay_quest_ghost
+  - first:
+      213: -8652528348449954264
+    second: gameplay_quest_normal_enemy
+  - first:
+      213: 698836135368859641
+    second: gameplay_quest_princess
+  - first:
+      213: 301460360758905983
+    second: gameplay_quest_wolf
+  - first:
+      213: -2535049977827154163
+    second: gameplay_quest_coins
+  - first:
+      213: 6625444317211977626
+    second: gameplay_quest_bear
+  - first:
+      213: -3609928973877377623
+    second: achievement_avt_ bear
+  - first:
+      213: -657010943037124159
+    second: achievement_avt_ dragon
+  - first:
+      213: 751438066267272391
+    second: achievement_avt_ princess
+  - first:
+      213: 7262516488236486548
+    second: achievement_avt_demon
+  - first:
+      213: 5429329877105813052
+    second: achievement_avt_ghost
+  - first:
+      213: 9069212474661491894
+    second: achievement_avt_normal_enemy
+  - first:
+      213: -8946891411398738407
+    second: achievement_avt_treasure
+  - first:
+      213: -2621678501736988095
+    second: achievement_avt_wolf
+  - first:
+      213: -3079652802905636077
+    second: achievement_progeress_foreground
+  - first:
+      213: 3395340595916980898
+    second: achievement_progressbar
+  - first:
+      213: -2608044636002990854
+    second: gameplay_element_knife
+  - first:
+      213: -4018408342052517112
+    second: achievement_avt_ coins
+  - first:
+      213: 8629674021397190682
+    second: gameplay_popup_quest
+  - first:
+      213: -8005250751962070486
+    second: achievement_avt_bear
+  - first:
+      213: 8231652551209135124
+    second: achievement_avt_build
+  - first:
+      213: 8240285321037445540
+    second: achievement_avt_coins
+  - first:
+      213: -5262442230301551899
+    second: achievement_avt_dragon
+  - first:
+      213: -1351323320924700088
+    second: achievement_avt_fb
+  - first:
+      213: -8012129277963864674
+    second: achievement_avt_food
+  - first:
+      213: -7205888952592099012
+    second: achievement_avt_gloves
+  - first:
+      213: 6002243968749263659
+    second: achievement_avt_princess
+  - first:
+      213: 6946719360692594053
+    second: achievement_avt_shiels
+  - first:
+      213: -7777218362677055116
+    second: achievement_avt_skins
+  - first:
+      213: 8233822610960439011
+    second: achievement_avt_sword
+  - first:
+      213: -735317620552391411
+    second: achievement_avt_wall
+  - first:
+      213: -6461174817527809545
+    second: achievement_avt_ jade
+  - first:
+      213: -7060658300670080458
+    second: achievement_avt_desert
+  - first:
+      213: 8482001325032676607
+    second: achievement_avt_earth
+  - first:
+      213: 5482468058312055718
+    second: achievement_avt_iceland
+  - first:
+      213: 6461590427135919615
+    second: achievement_avt_infernor
+  - first:
+      213: 5784960776674217681
+    second: achievement_avt_olympus
+  - first:
+      213: -4252758187077107466
+    second: achievement_avt_ main
+  - first:
+      213: 8901086123055936676
+    second: gameplay_element_resurrected_water
+  - first:
+      213: -4238543376718841236
+    second: gameplay_element_boomb_2
+  - first:
+      213: 294082648837656546
+    second: rate_element_stars
+  - first:
+      213: 8853133743799239516
+    second: achievement_avt_ bear_2
+  - first:
+      213: 1742346086412583869
+    second: achievement_avt_ bone
+  - first:
+      213: 4056575658775841366
+    second: achievement_avt_ craze
+  - first:
+      213: 2967879288756271793
+    second: achievement_avt_ dragon_2
+  - first:
+      213: 7392706600365320953
+    second: achievement_avt_ spider
+  - first:
+      213: -6024290137504966868
+    second: achievement_avt_demon_2
+  - first:
+      213: 5162791099744815091
+    second: gameplay_quest_bear_2
+  - first:
+      213: -7284706722390566258
+    second: gameplay_quest_bone
+  - first:
+      213: -2568130103379029151
+    second: gameplay_quest_craze
+  - first:
+      213: -3471238095826610465
+    second: gameplay_quest_demon_2
+  - first:
+      213: 9213972857901744532
+    second: gameplay_quest_dragon_2
+  - first:
+      213: -2390314316352074124
+    second: gameplay_quest_spider
+  - first:
+      213: 9052457485323921292
+    second: gameplay_tower_flag
+  - first:
+      213: 7229016735377167291
+    second: achievement_avt_spider
+  - first:
+      213: 6811502159388901825
+    second: gameplay_element_axe
+  - first:
+      213: -8042232747915581404
+    second: achievement_avt_ holyywater
+  - first:
+      213: -7463117331750979165
+    second: achievement_avt_ key
+  - first:
+      213: 8331131338381300652
+    second: achievement_avt_ shiels
+  - first:
+      213: -1822750048151061786
+    second: achievement_avt_ sword_2
+  - first:
+      213: -8125961175800624043
+    second: achievement_avt_knife
+  - first:
+      213: -8531408960323180009
+    second: achievement_avt_ axe
+  - first:
+      213: 6062226822471383672
+    second: fishpin
+  - first:
+      213: 6113622008663255153
+    second: gameplay_tower_flag_jp_enemy
+  - first:
+      213: 2248107010170299711
+    second: gameplay_tower_flag_jp_hero
+  - first:
+      213: 2449510056059950578
+    second: gameplay_tower_jp_enemy
+  - first:
+      213: -9192933062392161632
+    second: gameplay_tower_jp_hero
+  - first:
+      213: -8443361483352683924
+    second: shuriken
+  - first:
+      213: 1619662454133124289
+    second: sword_katana
+  - first:
+      213: -3731896933506395588
+    second: achievement_avt_ katana
+  - first:
+      213: -808642977512487547
+    second: achievement_avt_ shuriken
+  - first:
+      213: 2155301625933162902
+    second: achievement_avt_golbin_bomb
+  - first:
+      213: -3761885634021168733
+    second: gameplay_quest_goblin_bomb
+  - first:
+      213: -8250490052820711268
+    second: achievement_avt_comingsoon
+  - first:
+      213: -2437838979921475561
+    second: achievement_avt_dailyreward
+  - first:
+      213: 5626727684635774634
+    second: achievement_avt_logingame
+  - first:
+      213: 5205936782057284970
+    second: achievement_avt_watchads
+  - first:
+      213: -1295331243178468426
+    second: achievement_avt_ kappa
+  - first:
+      213: 8919095050675379321
+    second: gameplay_element_blood_sword
+  - first:
+      213: -8348961879558757073
+    second: achievement_avt_ blood_sword
+  - first:
+      213: -6973731561859236626
+    second: achievement_avt_ hydra
+  - first:
+      213: -6877062280420584469
+    second: achievement_avt_ wolfman
+  - first:
+      213: -1020615063805352248
+    second: gameplay_tower_sea_enemy
+  - first:
+      213: -8661617313858189829
+    second: gameplay_tower_sea_hero
+  - first:
+      213: -1052030572973967928
+    second: mo neo
+  - first:
+      213: -8403525106174771112
+    second: rong bien
+  - first:
+      213: -6919904449521149788
+    second: achievement_avt_ jung
+  - first:
+      213: 797217557032596648
+    second: achievement_avt_ kraken
+  - first:
+      213: 8020127363933988199
+    second: achievement_avt_ umibozu
+  - first:
+      213: 4466023927244289343
+    second: achievement_avt_ wendigo
+  - first:
+      213: -6222631922191317348
+    second: electric
+  - first:
+      213: 4350692967182185145
+    second: fire
+  - first:
+      213: -3108140654771344064
+    second: ice
+  - first:
+      213: -6759049477965372836
+    second: Mace
+  - first:
+      213: 4459034281331083381
+    second: poison
+  - first:
+      213: -1461714916773735795
+    second: ten
+  - first:
+      213: 3014001039409970564
+    second: gameplay_element_cung
+  - first:
+      213: 1951160343409508939
+    second: achievement_avt_ cungten
+  - first:
+      213: -4923499243915721732
+    second: achievement_avt_ doc
+  - first:
+      213: 5894222436387843447
+    second: achievement_avt_ fire
+  - first:
+      213: -2622546656872168447
+    second: achievement_avt_ mace
+  - first:
+      213: 3826389355106959119
+    second: achievement_avt_electric
+  - first:
+      213: -4339850728715088739
+    second: achievement_avt_ice
+  - first:
+      213: -84531058291257076
+    second: gameplay_element_mace
+  - first:
+      213: -4632550543378970078
+    second: achievement_avt_ pollaxe
+  - first:
+      213: -5445379617960174605
+    second: gameplay_element_pollaxe
+  - first:
+      213: -6820916413675816662
+    second: achievement_avt_ibuniyip
+  - first:
+      213: -1958860111412065937
+    second: achievement_avt_icedragon
+  - first:
+      213: -2594526954192239845
+    second: achievement_avt_poisonsnake
+  - first:
+      213: 6452705520437660295
+    second: gameplay_element_doc
+  - first:
+      213: 6602642149922182165
+    second: gameplay_element_electric
+  - first:
+      213: -1317324677716616059
+    second: gameplay_element_fire
+  - first:
+      213: 3815268875054810511
+    second: gameplay_element_ice
+  - first:
+      213: -1275091559828384833
+    second: ingame_popup_text_medal
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: achievement_avt_ axe
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 2534
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a2a5e70c85a9980800000000000000
+      internalID: -8531408960323180009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ bear_2
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1194
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c538d2ceb36acda70800000000000000
+      internalID: 8853133743799239516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ blood_sword
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1545
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f256f9db767822c80800000000000000
+      internalID: -8348961879558757073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ bone
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 1543
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db30a64c88e0e2810800000000000000
+      internalID: 1742346086412583869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ craze
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1871
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a84d9a11adb4830800000000000000
+      internalID: 4056575658775841366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ cungten
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1545
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42c0c0aef9e31b10800000000000000
+      internalID: 1951160343409508939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ doc
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1545
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3cf7206873cabb0800000000000000
+      internalID: -4923499243915721732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ dragon_2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1871
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba7e861d76003920800000000000000
+      internalID: 2967879288756271793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ fire
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1477
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77de804b31c7cc150800000000000000
+      internalID: 5894222436387843447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ holyywater
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1871
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4286a73ecef346090800000000000000
+      internalID: -8042232747915581404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ hydra
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1477
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec3378c714583f90800000000000000
+      internalID: -6973731561859236626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ jade
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1411
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f93e897cbb4556a0800000000000000
+      internalID: -6461174817527809545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ jung
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1411
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a895aef09f87ff90800000000000000
+      internalID: -6919904449521149788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ kappa
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1386
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbd1e7e81f060ee0800000000000000
+      internalID: -1295331243178468426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ katana
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1382
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325bfbe283a53cc0800000000000000
+      internalID: -3731896933506395588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ key
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1706
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9fbebf35ead6890800000000000000
+      internalID: -7463117331750979165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ kraken
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1382
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4f1afe429401b00800000000000000
+      internalID: 797217557032596648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ mace
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1384
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1040f3ed5b7da9bd0800000000000000
+      internalID: -2622546656872168447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ main
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1384
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f082aff5fa2bf4c0800000000000000
+      internalID: -4252758187077107466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ pollaxe
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1384
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a8ad933dfd5bfb0800000000000000
+      internalID: -4632550543378970078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ shiels
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1706
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca39751efcf1e9370800000000000000
+      internalID: 8331131338381300652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ shuriken
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1316
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585014f0f7f17c4f0800000000000000
+      internalID: -808642977512487547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ spider
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1706
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fae57b1c7b289660800000000000000
+      internalID: 7392706600365320953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ sword_2
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1638
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea31a11d7a44b6e0800000000000000
+      internalID: -1822750048151061786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ umibozu
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1316
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765eca458573d4f60800000000000000
+      internalID: 8020127363933988199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ wendigo
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1250
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f357acd89118afd30800000000000000
+      internalID: 4466023927244289343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ wolfman
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1250
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31b4dca44cf80a0800000000000000
+      internalID: -6877062280420584469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_bear
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1225
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224f5fcad2a7e090800000000000000
+      internalID: -8005250751962070486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_build
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1221
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c2245d164bc3270800000000000000
+      internalID: 8231652551209135124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_coins
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1221
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a97d4037df5b5270800000000000000
+      internalID: 8240285321037445540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_comingsoon
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1068
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c984aba820f508d80800000000000000
+      internalID: -8250490052820711268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_dailyreward
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1033
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7180e2e2d5e0b2ed0800000000000000
+      internalID: -2437838979921475561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_demon
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1223
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc0c08444a9c460800000000000000
+      internalID: 7262516488236486548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_demon_2
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1638
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27902ab90c656ca0800000000000000
+      internalID: -6024290137504966868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_desert
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1223
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a852c3fa0830e90800000000000000
+      internalID: -7060658300670080458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_dragon
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1223
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e29cd35cac08f6b0800000000000000
+      internalID: -5262442230301551899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_earth
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1155
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc17faf34f16b570800000000000000
+      internalID: 8482001325032676607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_electric
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1155
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f7c7b68d01a1530800000000000000
+      internalID: 3826389355106959119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_fb
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1089
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842059769922f3de0800000000000000
+      internalID: -1351323320924700088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_food
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1089
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95f47c2fd23fc090800000000000000
+      internalID: -8012129277963864674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ghost
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1064
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36ae45e1cad85b40800000000000000
+      internalID: 5429329877105813052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_gloves
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1060
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3916d11d2a8ffb90800000000000000
+      internalID: -7205888952592099012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_golbin_bomb
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1060
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6996195d86b29ed10800000000000000
+      internalID: 2155301625933162902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ibuniyip
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 907
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29b83819ac3751a0800000000000000
+      internalID: -6820916413675816662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_ice
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 872
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c87b871c0c5c3c0800000000000000
+      internalID: -4339850728715088739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_icedragon
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 899
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f690a9e6b1bb0d4e0800000000000000
+      internalID: -1958860111412065937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_iceland
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1062
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab9d14d6a3a51c40800000000000000
+      internalID: 5482468058312055718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_infernor
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 154
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5408d224e2ca950800000000000000
+      internalID: 6461590427135919615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_knife
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1572
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cc9c12d59ca3f80800000000000000
+      internalID: -8125961175800624043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_logingame
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1062
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae429a7407261e40800000000000000
+      internalID: 5626727684635774634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_normal_enemy
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 899
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b45db8e1b05cdd70800000000000000
+      internalID: 9069212474661491894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_olympus
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 994
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de0c352d2f484050800000000000000
+      internalID: 5784960776674217681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_poisonsnake
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 994
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1302374b736efbd0800000000000000
+      internalID: -2594526954192239845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_princess
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 928
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bd78c96114c4350800000000000000
+      internalID: 6002243968749263659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_skins
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 928
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4713df7ca15c11490800000000000000
+      internalID: -7777218362677055116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_spider
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1572
+        width: 163
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3928b7b60a25460800000000000000
+      internalID: 7229016735377167291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_sword
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 903
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e650ed3a0a644270800000000000000
+      internalID: 8233822610960439011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_treasure
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 899
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91eb59bf9a146d380800000000000000
+      internalID: -8946891411398738407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_wall
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 899
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05a3ed1580abc5f0800000000000000
+      internalID: -735317620552391411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_watchads
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 746
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a652aa9cbe33f3840800000000000000
+      internalID: 5205936782057284970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_avt_wolf
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 711
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14240bcfa4ded9bd0800000000000000
+      internalID: -2621678501736988095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_progeress_foreground
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2165
+        width: 316
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 79, y: 8, z: 79, w: 9}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313064ba710e245d0800000000000000
+      internalID: -3079652802905636077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achievement_progressbar
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2141
+        width: 304
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 76, y: 5, z: 76, w: 6}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2481f584cae1f20800000000000000
+      internalID: 3395340595916980898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishpin
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1803
+        width: 303
+        height: 336
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a704d0d2b512450800000000000000
+      internalID: 6062226822471383672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_btn_castle
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 3308
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef0340fe6eaf10e0800000000000000
+      internalID: -2296925493435101212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_btn_detail_x5
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 2985
+        width: 99
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586d43cfb9c60f250800000000000000
+      internalID: 5976396122727700101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_btn_home
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 3166
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5098dcdc63acc40800000000000000
+      internalID: 5533295349722580473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_btn_replay
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 3024
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f669efa79cb8c040800000000000000
+      internalID: 4668188373446911736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_btn_skip
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2882
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acde38fec24499630800000000000000
+      internalID: 3934250709272489418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_axe
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1802
+        width: 191
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c18e250021578e50800000000000000
+      internalID: 6811502159388901825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_blood_sword
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 1229
+        width: 190
+        height: 571
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c537571bdf6cb70800000000000000
+      internalID: 8919095050675379321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_boomb_2
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 1737
+        width: 275
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ab691714bad25c0800000000000000
+      internalID: -4238543376718841236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_cage
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3450
+        width: 690
+        height: 645
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdd7f3518b46a260800000000000000
+      internalID: 7108452080682524081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_cung
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 3514
+        width: 78
+        height: 471
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d70baf9f1e3d920800000000000000
+      internalID: 3014001039409970564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_doc
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 2699
+        width: 163
+        height: 532
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a83e1ab7d9c8950800000000000000
+      internalID: 6452705520437660295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_electric
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1611
+        width: 180
+        height: 577
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51412259d0c41ab50800000000000000
+      internalID: 6602642149922182165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_fire
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 315
+        width: 155
+        height: 555
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c58d26f2ce7bde0800000000000000
+      internalID: -1317324677716616059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_food
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 2006
+        width: 208
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0100930cfb8b32f50800000000000000
+      internalID: 6855526191491252240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_gloves
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2743
+        width: 129
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f54a133e7a3e8c0800000000000000
+      internalID: -3971145852178374801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_ice
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 332
+        width: 156
+        height: 538
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f850f34e3de82f430800000000000000
+      internalID: 3815268875054810511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_key
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 2429
+        width: 193
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021c61c1e54adb8e0800000000000000
+      internalID: -1676002762206822112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_knife
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1708
+        width: 186
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4cda8b83d5ecbd0800000000000000
+      internalID: -2608044636002990854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_mace
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 2190
+        width: 174
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01df0a437fa3def0800000000000000
+      internalID: -84531058291257076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_pollaxe
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 3525
+        width: 120
+        height: 570
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbd45c96102e64b0800000000000000
+      internalID: -5445379617960174605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_resurrected_water
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1359
+        width: 172
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a478ef3ba2078b70800000000000000
+      internalID: 8901086123055936676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_shield
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1547
+        width: 225
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d9c62b0ed05db60800000000000000
+      internalID: 7770131990814956827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_element_wall
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2426
+        width: 120
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06949eefc39b6da90800000000000000
+      internalID: -7289435275226691232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_gift_progeress_foreground
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 2487
+        width: 404
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee146b972d0156f00800000000000000
+      internalID: 1109311379387859438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_gift_progressbar
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 2437
+        width: 394
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e83c3a0120b30250800000000000000
+      internalID: 5909760791992350951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_gold_1
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 2473
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36429e3ab717da50800000000000000
+      internalID: 6545726672087434811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_gold_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2353
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0966659b16e8c60800000000000000
+      internalID: 7822297051435536566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_gold_3
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 2507
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33e6bd42decee220800000000000000
+      internalID: 2517176644388971322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_gold_4
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2389
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6cf0a11c4e50200800000000000000
+      internalID: 145774080976471716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_gold_5
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 2439
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff473ede8a8bd4b0800000000000000
+      internalID: -5414581780764733451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_item_sword
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 3093
+        width: 100
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aabd29dc3afd7270800000000000000
+      internalID: 8250025231661251233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_popup_quest
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2102
+        width: 67
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 24, y: 42, z: 24, w: 42}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18dbccecc2c2c770800000000000000
+      internalID: 8629674021397190682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_bear
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 177
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97ec8ed08e42fb50800000000000000
+      internalID: 6625444317211977626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_bear_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 22
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f786ddc62be5a740800000000000000
+      internalID: 5162791099744815091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_bone
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 556
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a920ff4d587ea90800000000000000
+      internalID: -7284706722390566258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_chest
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 744
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bbb5b72ada86230800000000000000
+      internalID: 3632344012840221444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_coins
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 401
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0720c7f971b1dcd0800000000000000
+      internalID: -2535049977827154163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_craze
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 839
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1631b1b074b2c5cd0800000000000000
+      internalID: -2568130103379029151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_demon
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 839
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42442aadd3c32d590800000000000000
+      internalID: -7650986580590312412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_demon_2
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 773
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6937fd75fa3dfc0800000000000000
+      internalID: -3471238095826610465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_dragon
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 773
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e84e4b0c1c0f6100800000000000000
+      internalID: 103314631041108198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_dragon_2
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 748
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491035d1f7b9edf70800000000000000
+      internalID: 9213972857901744532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_ghost
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 684
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6328a982822f81d70800000000000000
+      internalID: 9014220908475875894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_goblin_bomb
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 684
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9e58a72f81bcbc0800000000000000
+      internalID: -3761885634021168733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_normal_enemy
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 618
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826a4a56f4b0ce780800000000000000
+      internalID: -8652528348449954264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_princess
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 618
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff1ed433c3c2b900800000000000000
+      internalID: 698836135368859641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_spider
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 529
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ecd403bc5e3ded0800000000000000
+      internalID: -2390314316352074124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_quest_wolf
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 529
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c45e4d9900f2400800000000000000
+      internalID: 301460360758905983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_skin_complete
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 3379
+        width: 143
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aefc4279b34e4a10800000000000000
+      internalID: 1895526956935216804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_skin_shadow
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 3233
+        width: 143
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdf98afa06d2cb00800000000000000
+      internalID: 847475022540439027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tittle_level
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1956
+        width: 338
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc2c0f1675b75900800000000000000
+      internalID: 673206188246838489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2036
+        width: 546
+        height: 575
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 130, y: 150, z: 120, w: 252}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6830ef696b05cb0800000000000000
+      internalID: -4877197636819253597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_enemy
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 2708
+        width: 546
+        height: 575
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 120, y: 150, z: 130, w: 252}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998576d4f2511f140800000000000000
+      internalID: 4751602374758848665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_enemy_inside
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 2248
+        width: 343
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 86, y: 55, z: 86, w: 56}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5048f057d266a450800000000000000
+      internalID: 6099671422235852892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_flag
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 2395
+        width: 110
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87ee05fe1ac0ad70800000000000000
+      internalID: 9052457485323921292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_flag_enemy
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2588
+        width: 121
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbac1742da3709f10800000000000000
+      internalID: 2274444999300074175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_flag_jp_enemy
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 3359
+        width: 69
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178226553d2f7d450800000000000000
+      internalID: 6113622008663255153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_flag_jp_hero
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2271
+        width: 68
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35244e2a61e23f10800000000000000
+      internalID: 2248107010170299711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_inside
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 2024
+        width: 343
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 86, y: 55, z: 86, w: 56}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804e507b2860d0f10800000000000000
+      internalID: 2237451748359136264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_inside_2
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 2201
+        width: 355
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff8ca900bed71d80800000000000000
+      internalID: -8279904542239453188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_inside_3
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 2472
+        width: 355
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f0e0f01bb112500800000000000000
+      internalID: 369607091696832381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_jp_enemy
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 3382
+        width: 559
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 130, y: 150, z: 120, w: 252}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5533dfa686ef120800000000000000
+      internalID: 2449510056059950578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_jp_hero
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 3285
+        width: 559
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 130, y: 150, z: 130, w: 252}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aadb2406142c6080800000000000000
+      internalID: -9192933062392161632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_sea_enemy
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 2547
+        width: 546
+        height: 833
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 130, y: 177, z: 120, w: 518}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c62875c10c06d1f0800000000000000
+      internalID: -1020615063805352248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_tower_sea_hero
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2613
+        width: 546
+        height: 835
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 137, y: 163, z: 136, w: 522}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf50c1bb1f0cbc780800000000000000
+      internalID: -8661617313858189829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gameplay_win_element_flag
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1774
+        width: 261
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b382ac9cebff8830800000000000000
+      internalID: 4075753181452338098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ingame_popup_text_medal
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 2641
+        width: 198
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb394586bf6fd4ee0800000000000000
+      internalID: -1275091559828384833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mo neo
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 2224
+        width: 192
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5390d84cf6661f0800000000000000
+      internalID: -1052030572973967928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rate_element_stars
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 3890
+        width: 586
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef039a6c9ac41400800000000000000
+      internalID: 294082648837656546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rong bien
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 2299
+        width: 42
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8504061907ea06b80800000000000000
+      internalID: -8403525106174771112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shuriken
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 2015
+        width: 282
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a4c8a377723da80800000000000000
+      internalID: -8443361483352683924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sword_katana
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 2450
+        width: 87
+        height: 533
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc64a2bb623a7610800000000000000
+      internalID: 1619662454133124289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ten
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 3987
+        width: 644
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82dfc61702f6bbe0800000000000000
+      internalID: -1461714916773735795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      achievement_avt_ axe: -8531408960323180009
+      achievement_avt_ bear_2: 8853133743799239516
+      achievement_avt_ blood_sword: -8348961879558757073
+      achievement_avt_ bone: 1742346086412583869
+      achievement_avt_ craze: 4056575658775841366
+      achievement_avt_ cungten: 1951160343409508939
+      achievement_avt_ doc: -4923499243915721732
+      achievement_avt_ dragon_2: 2967879288756271793
+      achievement_avt_ fire: 5894222436387843447
+      achievement_avt_ holyywater: -8042232747915581404
+      achievement_avt_ hydra: -6973731561859236626
+      achievement_avt_ jade: -6461174817527809545
+      achievement_avt_ jung: -6919904449521149788
+      achievement_avt_ kappa: -1295331243178468426
+      achievement_avt_ katana: -3731896933506395588
+      achievement_avt_ key: -7463117331750979165
+      achievement_avt_ kraken: 797217557032596648
+      achievement_avt_ mace: -2622546656872168447
+      achievement_avt_ main: -4252758187077107466
+      achievement_avt_ pollaxe: -4632550543378970078
+      achievement_avt_ shiels: 8331131338381300652
+      achievement_avt_ shuriken: -808642977512487547
+      achievement_avt_ spider: 7392706600365320953
+      achievement_avt_ sword_2: -1822750048151061786
+      achievement_avt_ umibozu: 8020127363933988199
+      achievement_avt_ wendigo: 4466023927244289343
+      achievement_avt_ wolfman: -6877062280420584469
+      achievement_avt_bear: -8005250751962070486
+      achievement_avt_build: 8231652551209135124
+      achievement_avt_coins: 8240285321037445540
+      achievement_avt_comingsoon: -8250490052820711268
+      achievement_avt_dailyreward: -2437838979921475561
+      achievement_avt_demon: 7262516488236486548
+      achievement_avt_demon_2: -6024290137504966868
+      achievement_avt_desert: -7060658300670080458
+      achievement_avt_dragon: -5262442230301551899
+      achievement_avt_earth: 8482001325032676607
+      achievement_avt_electric: 3826389355106959119
+      achievement_avt_fb: -1351323320924700088
+      achievement_avt_food: -8012129277963864674
+      achievement_avt_ghost: 5429329877105813052
+      achievement_avt_gloves: -7205888952592099012
+      achievement_avt_golbin_bomb: 2155301625933162902
+      achievement_avt_ibuniyip: -6820916413675816662
+      achievement_avt_ice: -4339850728715088739
+      achievement_avt_icedragon: -1958860111412065937
+      achievement_avt_iceland: 5482468058312055718
+      achievement_avt_infernor: 6461590427135919615
+      achievement_avt_knife: -8125961175800624043
+      achievement_avt_logingame: 5626727684635774634
+      achievement_avt_normal_enemy: 9069212474661491894
+      achievement_avt_olympus: 5784960776674217681
+      achievement_avt_poisonsnake: -2594526954192239845
+      achievement_avt_princess: 6002243968749263659
+      achievement_avt_skins: -7777218362677055116
+      achievement_avt_spider: 7229016735377167291
+      achievement_avt_sword: 8233822610960439011
+      achievement_avt_treasure: -8946891411398738407
+      achievement_avt_wall: -735317620552391411
+      achievement_avt_watchads: 5205936782057284970
+      achievement_avt_wolf: -2621678501736988095
+      achievement_progeress_foreground: -3079652802905636077
+      achievement_progressbar: 3395340595916980898
+      fishpin: 6062226822471383672
+      gameplay_btn_castle: -2296925493435101212
+      gameplay_btn_detail_x5: 5976396122727700101
+      gameplay_btn_home: 5533295349722580473
+      gameplay_btn_replay: 4668188373446911736
+      gameplay_btn_skip: 3934250709272489418
+      gameplay_element_axe: 6811502159388901825
+      gameplay_element_blood_sword: 8919095050675379321
+      gameplay_element_boomb_2: -4238543376718841236
+      gameplay_element_cage: 7108452080682524081
+      gameplay_element_cung: 3014001039409970564
+      gameplay_element_doc: 6452705520437660295
+      gameplay_element_electric: 6602642149922182165
+      gameplay_element_fire: -1317324677716616059
+      gameplay_element_food: 6855526191491252240
+      gameplay_element_gloves: -3971145852178374801
+      gameplay_element_ice: 3815268875054810511
+      gameplay_element_key: -1676002762206822112
+      gameplay_element_knife: -2608044636002990854
+      gameplay_element_mace: -84531058291257076
+      gameplay_element_pollaxe: -5445379617960174605
+      gameplay_element_resurrected_water: 8901086123055936676
+      gameplay_element_shield: 7770131990814956827
+      gameplay_element_wall: -7289435275226691232
+      gameplay_gift_progeress_foreground: 1109311379387859438
+      gameplay_gift_progressbar: 5909760791992350951
+      gameplay_item_gold_1: 6545726672087434811
+      gameplay_item_gold_2: 7822297051435536566
+      gameplay_item_gold_3: 2517176644388971322
+      gameplay_item_gold_4: 145774080976471716
+      gameplay_item_gold_5: -5414581780764733451
+      gameplay_item_sword: 8250025231661251233
+      gameplay_popup_quest: 8629674021397190682
+      gameplay_quest_bear: 6625444317211977626
+      gameplay_quest_bear_2: 5162791099744815091
+      gameplay_quest_bone: -7284706722390566258
+      gameplay_quest_chest: 3632344012840221444
+      gameplay_quest_coins: -2535049977827154163
+      gameplay_quest_craze: -2568130103379029151
+      gameplay_quest_demon: -7650986580590312412
+      gameplay_quest_demon_2: -3471238095826610465
+      gameplay_quest_dragon: 103314631041108198
+      gameplay_quest_dragon_2: 9213972857901744532
+      gameplay_quest_ghost: 9014220908475875894
+      gameplay_quest_goblin_bomb: -3761885634021168733
+      gameplay_quest_normal_enemy: -8652528348449954264
+      gameplay_quest_princess: 698836135368859641
+      gameplay_quest_spider: -2390314316352074124
+      gameplay_quest_wolf: 301460360758905983
+      gameplay_skin_complete: 1895526956935216804
+      gameplay_skin_shadow: 847475022540439027
+      gameplay_tittle_level: 673206188246838489
+      gameplay_tower: -4877197636819253597
+      gameplay_tower_enemy: 4751602374758848665
+      gameplay_tower_enemy_inside: 6099671422235852892
+      gameplay_tower_flag: 9052457485323921292
+      gameplay_tower_flag_enemy: 2274444999300074175
+      gameplay_tower_flag_jp_enemy: 6113622008663255153
+      gameplay_tower_flag_jp_hero: 2248107010170299711
+      gameplay_tower_inside: 2237451748359136264
+      gameplay_tower_inside_2: -8279904542239453188
+      gameplay_tower_inside_3: 369607091696832381
+      gameplay_tower_jp_enemy: 2449510056059950578
+      gameplay_tower_jp_hero: -9192933062392161632
+      gameplay_tower_sea_enemy: -1020615063805352248
+      gameplay_tower_sea_hero: -8661617313858189829
+      gameplay_win_element_flag: 4075753181452338098
+      ingame_popup_text_medal: -1275091559828384833
+      mo neo: -1052030572973967928
+      rate_element_stars: 294082648837656546
+      rong bien: -8403525106174771112
+      shuriken: -8443361483352683924
+      sword_katana: 1619662454133124289
+      ten: -1461714916773735795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
